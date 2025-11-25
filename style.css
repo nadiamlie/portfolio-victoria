@@ -1,0 +1,313 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* -- NAVBAR barra de navegação -- */
+.navbar {
+  width: 100%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  padding: 16px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 20px;
+  color: #4caf7a;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #2ecc71; /* verde */
+  font-size: 16px;
+  text-decoration: none; /* sem sublinhado inicialmente */
+  position: relative; /* para o pseudo-elemento funcionar */
+  padding-bottom: 2px; /* espaço para o underline */
+}
+
+/* cria o sublinhado só no hover */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: #2ecc71; /* verde */
+  transition: width 0.3s ease;
+}
+
+/* quando passa o mouse, o underline aparece */
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Hamburguer (esconde no desktop) */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* -------- HERO -------- */
+.hero {
+  padding: 140px 40px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: linear-gradient(90deg, #f9fffa, #f7f5ff);
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.tag {
+  background: #dff5e3;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.highlight-green {
+  color: #4caf7a;
+}
+
+.highlight-purple {
+  color: #a490e3;
+}
+
+.subtext {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #363434;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.btn-green {
+  background: #4caf7a;
+  color: white;
+}
+
+.btn-light {
+  background: white;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+.btn-purple {
+  background: #b59ff5;
+  color: white;
+}
+
+.hero-image img {
+  width: 420px;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 25px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+
+/*--Sobre mim --*/
+.sobre-texto {
+  color: #414142;
+  max-width: 800px;       /* deixa o texto mais bonitinho */
+  margin: 0 auto;         /* centraliza o bloco */
+  text-align: justify;    /* justifica o texto */
+  text-justify: inter-word;
+  line-height: 1.6;
+}
+
+.verde {
+  color: #4caf7a;
+  font-weight: 600;
+}
+
+.roxinho {
+  color: #a490e3;
+  font-weight: 600;
+}
+
+
+/* -------- SECTIONS -------- */
+.section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.center {
+  max-width: 800px;
+  margin: auto;
+  font-size: 18px;
+  color: #555;
+}
+
+/* Cards */
+.cards {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  font-size: 16px;
+}
+/* -------- Abordagem -------- */
+.abordagem-texto {
+  color: #414142;
+  max-width: 800px;       /* deixa o texto mais bonitinho */
+  margin: 0 auto;         /* centraliza o bloco */
+  text-align: justify;    /* justifica o texto */
+  text-justify: inter-word;
+  line-height: 1.6;
+}
+
+.verde {
+  color: #4caf7a;
+  font-weight: 600;
+}
+
+.roxinho {
+  color: #a490e3;
+  font-weight: 600;
+}
+/* Áreas */
+.grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.area {
+  background: #f6f4ff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+/* -------- CONTATO -------- */
+.contact-wrapper {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.contact-box, .contact-form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+/* -------- FOOTER -------- */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #fafafa;
+  margin-top: 50px;
+}
+
+/* -------- RESPONSIVIDADE -------- */
+
+@media (max-width: 830px) {
+
+  /* Hamburguer aparece */
+  .hamburger {
+    display: block;
+  }
+
+  /* Esconde links */
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: white;
+    flex-direction: column;
+    width: 180px;
+    padding: 20px;
+    display: none;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 90%;
+    height: auto;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .contact-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+}

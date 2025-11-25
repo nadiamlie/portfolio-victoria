@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victória Stephanie — Fonoaudiologia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- barra de navegação -->
+  <header class="navbar">
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre Mim</a>
+      <a href="#abordagem">Abordagem</a>
+      <a href="#areas">Áreas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="logo">Victória Stephanie</div>
+
+    <!-- Botão hamburguer -->
+    <div class="hamburger" onclick="toggleMenu()">
+      ☰
+    </div>
+  </header>
+
+  <!-- HERO SECTION "o cartão de visita do site" -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <span class="tag">Fonoaudiologia Infantil</span>
+
+      <h1>
+        Desenvolvimento da <br>
+        <span class="highlight-green">Linguagem</span>
+        <span class="highlight-purple">Infantil</span>
+      </h1>
+
+      <p class="subtext"> <!-- descrição breve -->
+        Victória Stephanie — Acadêmica de Fonoaudiologia<br><br>
+        Experiência clínica e atuação humanizada no acompanhamento do 
+        desenvolvimento comunicativo infantil.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contato" class="btn btn-green">Agendar Consulta</a>
+        <a href="#areas" class="btn btn-light">Conhecer Áreas de Atuação</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="victoria-foto.jpeg" alt="Foto da profissional">
+    </div>
+  </section>
+
+  <!--SOBRE MIM-->
+  <section id="sobre" class="section">
+    <h2>Sobre Mim</h2>
+
+    <p class="sobre-texto">
+      Meu nome é <span class="verde"> Victória Stephanie Nogueira Lima</span> e sou acadêmica de Fonoaudiologia.
+      Atuo em estágio clínico acompanhando crianças em diferentes fases da comunicação, desde os primeiros sons até o uso funcional da linguagem. 
+      <br><br>
+      <span class="roxinho">Tenho interesse especial em atrasos de linguagem, desvio fonológico, dificuldades articulatórias, ampliação de vocabulário, estimulação precoce e desenvolvimento global da comunicação.
+      </span> 
+     </p>
+
+    <div class="cards">
+  <div class="card">
+    <h3>Atuação Humanizada</h3>
+    <p>Cuidado individualizado e acolhedor</p>
+  </div>
+
+  <div class="card">
+    <h3>Abordagem Lúdica</h3>
+    <p>Aprendizado através da brincadeira</p>
+  </div>
+
+  <div class="card">
+    <h3>Vivência Clínica</h3>
+    <p>Experiência prática supervisionada</p>
+  </div>
+</div>
+  </section>
+
+  <!-- ABORDAGEM -->
+  <section id="abordagem" class="section">
+    <h2>Minha Abordagem</h2>
+    <p class="center">
+      Acredito no <span class="verde"> aprendizado único de cada criança </span>. Utilizo práticas lúdicas,
+      estratégicas e baseadas em evidências científicas, tornando o processo terapêutico <span class="roxinho"> leve, motivador e significativo</span>.
+    </p>
+  </section>
+
+  <!-- ÁREAS DE ATUAÇÃO -->
+  <section id="areas" class="section">
+    <h2>Áreas de Atuação</h2>
+
+    <div class="grid">
+      <div class="area">Atraso de Linguagem</div>
+      <div class="area">Desvio Fonológico</div>
+      <div class="area">Dificuldades Articulatórias</div>
+      <div class="area">Ampliação de Vocabulário</div>
+      <div class="area">Estimulação Precoce</div>
+      <div class="area">Comunicação Inicial</div>
+      <div class="area">Desenvolvimento Global</div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="section">
+    <h2>Vamos Conversar?</h2>
+
+    <div class="contact-wrapper">
+
+      <div class="contact-box">
+        <h3>Informações de Contato</h3>
+        <p><strong>Email:</strong> victorianogueira18@icloud.com</p>
+        <p><strong>Telefone:</strong> (00) 00000-0000</p>
+        <br>
+        <a href="https://wa.me/550000000000" class="btn btn-green">Chamar no WhatsApp</a>
+      </div>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea placeholder="Sua mensagem" required></textarea>
+        <button class="btn btn-green" type="submit">Enviar Mensagem</button>
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Victória Stephanie Nogueira Lima — Fonoaudiologia Infantil
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("open");
+    }
+  </script>
+</body>
+</html>
